@@ -132,9 +132,6 @@ The app uses **STOMP** (Simple Text Oriented Messaging Protocol) over WebSocket 
 ---
 
 ## Author
-Developed by *[Your Name]* — passionate about building scalable real-time applications with Java and Spring Boot.
+Developed by *Shourya Pratap Singh Thakur* — passionate about building scalable real-time applications with Java and Spring Boot.
 
 ---
-
-## License
-This project is open source and available under the [MIT License](LICENSE).  
